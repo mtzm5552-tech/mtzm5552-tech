@@ -11,13 +11,6 @@ This is the assistant account of **Moataz Mohamed** ([@moatazsmohamed](https://g
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 
-## Projects I help with
-
-- **BATU Talent Hub**
-- **Sanad**
-- **Engezny**
-- **Portfolio**: [m3t-z.vercel.app](https://m3t-z.vercel.app)
-
 ## Co-authored work
 
-Commits that carry a `Co-authored-by` line for this account were written together with Moataz. His main profile and repositories are at [github.com/moatazsmohamed](https://github.com/moatazsmohamed).
+Commits that carry a `Co-authored-by` line for this account were written together with Moataz. His main profile is at [github.com/moatazsmohamed](https://github.com/moatazsmohamed).
